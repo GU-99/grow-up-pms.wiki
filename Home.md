@@ -1,5 +1,8 @@
 ## 📝 Description
 
+## 🛠️ Tech Stack
+![techstack](https://github.com/GU-99/grow-up-pms/assets/8318212/466f1988-fac5-4080-89f5-1141df998f94)
+
 ## 🏠 Crews (Members)
 
 | Frontend | Frontend | Frontend | Backend | Backend | 
