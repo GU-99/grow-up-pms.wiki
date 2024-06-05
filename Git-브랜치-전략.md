@@ -47,5 +47,6 @@
 > [!CAUTION]
 > develop 브랜치에서 main 브랜치로 병합할 때에는 모든 기능이 온전히 작동하는 것을 확인한 후 머지하도록 합니다.
 
-- **feature → develop:** Squash & Merge
+- **feature/bugfix → develop:** Squash & Merge
+- **hotfix → main:** Squash & Merge
 - **develop → main:** Create merge commit
