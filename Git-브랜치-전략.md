@@ -44,7 +44,7 @@
 | **hotfix**    | 긴급 수정      | main에 Pull Request로 병합 후 삭제 | - 🚨 **긴급 버그 수정**<br> - 🔖 **형식**: `hotfix/#{이슈번호}` |
 
 ## 🔀 Git Merge 전략
-> [!주의]
+> [!CAUTION]
 > develop 브랜치에서 main 브랜치로 병합할 때에는 모든 기능이 온전히 작동하는 것을 확인한 후 머지하도록 합니다.
 
 - **feature → develop:** Squash & Merge
