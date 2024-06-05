@@ -41,12 +41,12 @@
 | **develop**   | 개발 브랜치    | 삭제 불가                         | - 💻 **기능 및 버그 병합 브랜치**<br> - 🚫 **직접 커밋 금지**: Pull Request로만 병합                                        |
 | **feature**   | 기능 개발      | develop에 Pull Request로 병합 후 삭제 | - 🌟 **새로운 기능 개발**<br> - 🔖 **형식**: `feature/#{이슈번호}-{추가설명(선택)}` |
 | **bugfix**    | 버그 수정      | develop에 Pull Request로 병합 후 삭제 | - 🐛 **버그 수정 브랜치**<br> - 🔖 **형식**: `bugfix/#{이슈번호}-{추가설명(선택)}` |
-| **hotfix**    | 긴급 수정      | main에 Pull Request로 병합 후 삭제 | - 🚨 **긴급 버그 수정**<br> - 🔖 **형식**: `hotfix/#{이슈번호}-{추가설명(선택)}` |
+| **hotfix**    | 긴급 수정      | main, develop에 Pull Request로 병합 후 삭제 | - 🚨 **긴급 버그 수정**<br> - 🔖 **형식**: `hotfix/#{이슈번호}-{추가설명(선택)}` |
 
 ## 🔀 Git Merge 전략
 > [!CAUTION]
 > develop 브랜치에서 main 브랜치로 병합할 때에는 모든 기능이 온전히 작동하는 것을 확인한 후 머지하도록 합니다.
 
-- **feature/bugfix → develop:** Squash & Merge
+- **feature/bugfix/hotfix → develop:** Squash & Merge
 - **hotfix → main:** Squash & Merge
 - **develop → main:** Create merge commit
