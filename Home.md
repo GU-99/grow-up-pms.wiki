@@ -1,1 +1,8 @@
-2
+## 📝 Description
+
+## 🏠 Crews (Members)
+
+| Frontend | Frontend | Frontend | Backend | Backend | 
+|:----------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|
+| <img src="https://avatars.githubusercontent.com/u/32609010?v=4" width=100px alt="Suk Woo"/> | <img src="https://avatars.githubusercontent.com/u/51500821?v=4" width=100px alt="Yoonyesol"/> | <img src="https://avatars.githubusercontent.com/u/80694130?v=4" width=100px alt="pearl"/> | <img src="https://avatars.githubusercontent.com/u/79262624?v=4" width=100px alt="KimJayhyun"/> | <img src="https://avatars.githubusercontent.com/u/8318212?v=4" width=100px alt="su6net"/> |
+|                          [Seok93](https://github.com/Seok93)                           |                          [Yoonyesol](https://github.com/Yoonyesol)                           |                          [kimpearl3599](https://github.com/kimpearl3599)                           |                          [KimJayhyun](https://github.com/KimJayhyun)                           |                          [su6net](https://github.com/su6net)                           |
