@@ -25,11 +25,11 @@
 > Checkstyle은 Java 코드의 스타일을 검사하고 일관성을 유지하는 도구입니다. 주로 코드 포맷, 변수 명명 규칙 등 다양한 코드 스타일 규칙을 정의하고 검사하여 코드 품질을 향상시키는 데 사용됩니다. 팀원들이 일관된 코드 스타일을 유지하도록 도와주어 코드의 가독성과 유지보수성을 높여줄 수 있습니다.
 
 1. [이곳](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) 혹은 `Settings(Ctrl+Alt+S) > Plugins`에서 `CheckStyle-IDEA`를 설치할 수 있습니다.
-2. `Tools > Checkstyle`에 들어가서 `+` 버튼을 누른 뒤 `Use a local Checkstyle file`을 누르고 `.github/custom_google_checks.xml`을 선택합니다.
+2. `Tools > Checkstyle`에 들어가서 `+` 버튼을 누른 뒤 `Use a local Checkstyle file`을 누르고 `styleguide/custom_google_checks.xml`을 선택합니다.
 
 ![image](https://github.com/GU-99/grow-up-pms/assets/8318212/c8f58f7b-2849-4057-ba46-61f27a664efc)
 
 3. 새로 추가한 설정 파일을 체크하고 `OK`를 눌러 적용합니다.
 
 > [!WARNING]
-> `.github/custom_google_checks.xml`을 적용하다가 오류가 발생하면 `Checkstyle version`이 최신 버전인지 한 번 확인해보세요.
+> `styleguide/custom_google_checks.xml`을 적용하다가 오류가 발생하면 `Checkstyle version`이 최신 버전인지 한 번 확인해보세요.
