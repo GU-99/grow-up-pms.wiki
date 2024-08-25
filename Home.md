@@ -6,6 +6,6 @@
 ## 🏠 Backend Crew
 
 | Backend | Backend |
-|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|
-| <img src="https://avatars.githubusercontent.com/u/8318212?v=4" width=100px alt="su6net"/> | <img src="https://avatars.githubusercontent.com/u/74171272?v=4" width=100px alt="longBright"/> | 
-|                          [su6net](https://github.com/su6net)                           |                          [longBright](https://github.com/longBright) |
+|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|
+| <img src="https://avatars.githubusercontent.com/u/8318212?v=4" width=100px alt="su6net"/> | <img src="https://avatars.githubusercontent.com/u/74171272?v=4" width=100px alt="longBright"/> | <img src="https://avatars.githubusercontent.com/u/79262624?v=4" width=100px alt="KimJayhyun"/> | 
+|                          [su6net](https://github.com/su6net)                           |                          [longBright](https://github.com/longBright) |                          [KimJayhyun](https://github.com/KimJayhyun) |
