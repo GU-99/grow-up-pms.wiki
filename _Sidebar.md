@@ -14,7 +14,7 @@
 
 ## 📅 회의록
 <details>
-  <summary><h3>2024년 8월</h3></summary>
+  <summary><h4>2024년 8월</h4></summary>
 
 * [2024. 08. 25 (Sun)](2024.-08.-25(Sun))
 * [2024. 08. 21 (Wed)](2024.-08.-21(Wed))
@@ -24,14 +24,14 @@
 * [2024. 08. 07 (Wed)](2024.-08.-07(Wed))
 </details>
 <details>
-  <summary><h3>2024년 7월</h3></summary>
+  <summary><h4>2024년 7월</h4></summary>
 
 * [2024. 07. 27 (Sat)](2024.-07.-27(Sat))
 * [2024. 07. 14 (Sun)](2024.-07.-14(Sun))
 * [2024. 07. 10 (Wed)](2024.-07.-10(Wed))
 </details>
 <details>
-  <summary><h3>2024년 6월</h3></summary>
+  <summary><h4>2024년 6월</h4></summary>
 
 * [2024. 06. 30 (Sun)](2024.-06.-30(Sun))
 * [2024. 06. 27 (Thu)](2024.-06.-27(Thu))
