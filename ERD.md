@@ -1,4 +1,4 @@
-<a href="https://i.imgur.com/sGWX6mh.png"><img src="https://i.imgur.com/sGWX6mh.png"></a>
+<a href="https://i.imgur.com/sGWX6mh.png" target="_blank"><img src="https://i.imgur.com/sGWX6mh.png"></a>
 
 # 📑 테이블 명세서
 
