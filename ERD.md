@@ -1,4 +1,4 @@
-![erd-2](https://i.imgur.com/sGWX6mh.png)
+<a href="https://i.imgur.com/sGWX6mh.png"><img src="https://i.imgur.com/sGWX6mh.png"></a>
 
 # 📑 테이블 명세서
 
