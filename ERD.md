@@ -1,4 +1,4 @@
-![erd-2](https://github.com/user-attachments/assets/c616af09-bb9c-4178-86a8-c2f4b52b6ab9)
+![erd-2](https://i.imgur.com/sGWX6mh.png)
 
 # 📑 테이블 명세서
 
