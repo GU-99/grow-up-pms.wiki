@@ -1,4 +1,4 @@
-<a href="https://i.imgur.com/sGWX6mh.png" target="_blank"><img src="https://i.imgur.com/sGWX6mh.png"></a>
+![sGWX6mh](https://github.com/user-attachments/assets/6eef530f-46ed-4ffe-8f85-f80dca05553c)
 
 # 📑 테이블 명세서
 
