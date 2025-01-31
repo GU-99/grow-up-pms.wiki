@@ -19,6 +19,7 @@
 * [REST Docs에 Swagger UI 입히기](REST-Docs에-Swagger-UI-입히기)
 * [기본 키를 왜 외부로 노출시키면 안될까?](기본-키를-왜-외부로-노출시키면-안될까?)
 * [Testcontainer를 통해 테스트의 독립성과 신뢰성 높이기](Testcontainer를-통해-테스트의-독립성과-신뢰성-높이기)
+* [ECS 파헤치기: ECS(Elastic Container Service)에 대해 분석하기](https://github.com/GU-99/grow-up-pms/discussions/396)
 
 ## 📅 회의록
 
