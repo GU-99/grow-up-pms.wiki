@@ -4,7 +4,7 @@
 <img src="https://github.com/GU-99/grow-up-pms/assets/8318212/466f1988-fac5-4080-89f5-1141df998f94" width="70%" />
 
 ## 🏗️ Architecture
-![server-architecture drawio](https://github.com/user-attachments/assets/6d1dbf9e-481e-43b1-b921-83660d954eff)
+![server-architecture drawio](https://github.com/user-attachments/assets/5b752c9b-de5f-4d8c-bb28-6a14803f9738)
 
 ## 🏠 Backend Crew
 
