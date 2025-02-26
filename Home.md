@@ -1,7 +1,7 @@
 ## 📝 Description
 
 ## 🛠️ Tech Stack
-![tech-stack drawio](https://github.com/user-attachments/assets/57e3a229-3bb0-4544-bfda-f9a90ed4fdbf)
+![tech-stack drawio](https://github.com/user-attachments/assets/613bd79f-5eb3-4faa-9a30-836b3366578d)
 
 ## 🌟 Service Demonstration
 
