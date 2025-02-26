@@ -1,6 +1,7 @@
 ## 📝 Description
 
-## 🛠️ Backend Tech Stack
+## 🛠️ Tech Stack
+![tech-stack drawio](https://github.com/user-attachments/assets/57e3a229-3bb0-4544-bfda-f9a90ed4fdbf)
 
 ## 🌟 Service Demonstration
 
