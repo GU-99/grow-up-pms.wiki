@@ -2,7 +2,7 @@
 
 ## 🛠️ Backend Tech Stack
 
-## 🌟 서비스 미리보기
+## 🌟 Service Demonstration
 
 <table>
   <tr>
