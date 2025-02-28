@@ -1,4 +1,5 @@
 ## 📝 Description
+![growup_description (4)](https://github.com/user-attachments/assets/a1476b66-91f8-4b4e-9a55-c3a78bea82f2)
 
 ## 🛠️ Tech Stack
 ![tech-stack drawio](https://github.com/user-attachments/assets/613bd79f-5eb3-4faa-9a30-836b3366578d)
